@@ -1,0 +1,39 @@
+.details-container {
+  padding: 16px 0;
+}
+
+.person {
+  max-width: 400px;
+  margin-top: 16px;
+  padding: 24px;
+  border: 1px solid #000;
+}
+
+.person h2 {
+  margin: 0 0 16px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  row-gap: 4px;
+  margin: 0;
+}
+
+dd {
+  margin: 0;
+}
+
+.address {
+  margin: 24px -24px 0;
+  padding: 12px 24px;
+  background: #eee;
+}
+
+.alert {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 1px solid #c00;
+  background: #fdd;
+  color: #900;
+}

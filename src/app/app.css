@@ -1,0 +1,27 @@
+header
+{
+  align-items: center;
+  background: #333a44;
+  color: white;
+  font-family: sans-serif;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.router-outlet
+{
+  padding: 20px;
+  min-height: 60vh;
+  font-family: sans-serif;
+
+}
+footer {
+  border-radius: 10px;
+
+  width: 100%;
+  box-sizing: border-box;
+  background: #00604a;
+  color: white;
+  padding: 20px;
+  font-family: sans-serif;
+}

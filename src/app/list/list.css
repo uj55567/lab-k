@@ -1,0 +1,27 @@
+ul {
+  padding: 16px 0 16px 24px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li a {
+  color: #00c;
+  text-decoration: none;
+}
+
+.delete {
+  margin-left: 6px;
+  padding: 2px 8px;
+  background: #fff;
+  color: red;
+  border: 1px solid red;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete:hover {
+  background: red;
+  color: #fff;
+}
